@@ -1,0 +1,6 @@
+{
+  "name": "Worker Deployment Tracker",
+  "description": "Multi-role worker deployment and quota tracker with role-based dashboard, Excel export, and automated quota checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
